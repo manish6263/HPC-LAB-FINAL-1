@@ -32,11 +32,13 @@ The work focuses on architecture-level optimizations: multithreading, cache bloc
 │   ├── perf_ipc.png
 │   └── perf_miss_rate.png
 ├── run.sh
+├── run_expts.sh
 ├── run_median.sh
-├── tune_parameters.sh
+├── measure_perf.sh
 ├── plot_results.py
 ├── perf_plots.py
 ├── Makefile
+├── scorer.py
 └── report.md / report.pdf
 ```
 
